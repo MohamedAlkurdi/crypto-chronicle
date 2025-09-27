@@ -13,6 +13,10 @@
     /* overflow-x: hidden; */
 }
 
+html{
+    overflow-x: hidden;
+}
+
 a {
     font-weight: bold;
 }

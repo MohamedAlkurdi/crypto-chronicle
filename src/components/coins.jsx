@@ -59,9 +59,8 @@ export default function Coins() {
                     loading ?
                         <div className="w-full p-3 rounded-lg h-14 bg-secondary text-center capitalize text-xl cursor-not-allowed">one minute...</div>
                         : <button onClick={handleLoadMore} className="w-1/4 mt-6 text-main p-3 rounded-lg h-14 bg-secondary hover:bg-darkSecondary capitalize text-xl ">load more</button>
-                    : <NavLink to={'/coins'} className="w-1/4 mt-10 p-3 h-14 bg-main text-secondary hover:bg-lightMain text-center capitalize text-xl">learn more</NavLink>}
+                    : <NavLink to={'/coins'} className="w-1/4 mt-10 p-3 h-14 bg-main text-secondary rounded-lg hover:bg-lightMain text-center capitalize text-xl">learn more</NavLink>}
             </div>
         </>
-
     )
 }
